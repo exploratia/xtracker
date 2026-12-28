@@ -88,7 +88,7 @@ dependencies:
   simple_html_css: ^5.0.0
 
   # csv
-  csv: ^8.0.0
+  csv: ^9.0.0
 
 dev_dependencies:
   flutter_test:
